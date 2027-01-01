@@ -1,4 +1,4 @@
-# میز ترید طلا (Streamlit)
+# Mforex (Streamlit)
 
 - `app.py`: صفحه ورود با رمز و نمایش برنامه
 - `desk.html`: خود برنامه
