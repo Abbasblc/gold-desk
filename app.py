@@ -24,6 +24,8 @@ LOGIN_CSS = """<style>
 .st-key-card svg{display:block;width:100%;height:auto}
 .st-key-card [data-testid="stMarkdownContainer"]{width:100%}
 .st-key-card .t{direction:ltr;text-align:right;font-size:36px;line-height:1.4;font-weight:800;color:#fff;margin:6px 0 0;padding:0}
+.st-key-card .w{direction:rtl;text-align:right;font-size:19px;line-height:1.8;color:#fff;margin:6px 0 8px}
+.st-key-card .w b{color:#ffd84d;font-size:22px}
 .st-key-card .s{direction:rtl;text-align:right;font-size:16px;color:#bcd3e6;margin:2px 0 0}
 .st-key-card [data-testid="stForm"]{border:0;padding:0}
 .st-key-card label p{font-size:18px!important;font-weight:700;color:#ffd84d!important;text-align:right}
@@ -75,7 +77,7 @@ def login() -> None:
     ready = len(password) >= 8
     st.markdown(LOGIN_CSS, unsafe_allow_html=True)
     with st.container(key="card"):
-        st.markdown(f'{candles_svg()}<div class="t">Mforex</div><div class="s">میز ترید طلا. برای دیدن نمودار، رمز را وارد کنید.</div>', unsafe_allow_html=True)
+        st.markdown(f'{candles_svg()}<div class="t">Mforex</div><div class="w">دکتر محمد عزیز، خوش آمدید<br><b>سلطان آیندهٔ دنیای فارکس</b></div><div class="s">میز ترید طلا. برای دیدن نمودار، رمز را وارد کنید.</div>', unsafe_allow_html=True)
         with st.form("login"):
             typed = st.text_input("رمز ورود", type="password", placeholder="رمز را اینجا بنویسید", disabled=not ready)
             sent = st.form_submit_button("ورود به برنامه", use_container_width=True, disabled=not ready)
